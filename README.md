@@ -115,10 +115,18 @@ Being straight about it: the antibump thread runs close to per-frame while the p
 inside any vehicle. It is the heaviest loop in the resource. Everything else idles
 between 250 ms and 10 s.
 
+## Languages
+
+**Ten languages** — English, Portuguese (BR), Spanish, French, German, Italian,
+Russian, Chinese, Japanese and Korean. Only the `/steering` menu shows text to the
+player, and every string of it goes through `Locales.lua`. Set `Config.Language` and
+edit the file freely: it ships unencrypted.
+
 ## What is open
 
-`config.lua` and `fxmanifest.lua` ship unencrypted — every system switch, threshold,
-blacklist and prop hash is yours to edit. Core logic is escrow protected.
+`config.lua`, `Locales.lua` and `fxmanifest.lua` ship unencrypted — every system
+switch, threshold, blacklist, prop hash and string is yours to edit. Core logic is
+escrow protected.
 
 ## Support
 

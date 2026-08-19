@@ -30,7 +30,7 @@ Config.EnableWheeliePrevention     = true
 Config.EnableTireBurstOnCrash      = true
 Config.EnablePropRemover           = true
 Config.EnableManualTransmission    = false
-Config.EnableEngineBrakeRemoval    = false
+Config.EnableEngineBrakeRemoval    = false   -- on = every car, minus the blacklist
 Config.EnableSpeedLimiter          = false
 ```
 
@@ -40,6 +40,7 @@ The config ships with entries from the developer's own server. They are harmless
 left, but they will not match your fleet:
 
 - `Config.AntibumpBlacklist` — drift add-ons
+- `Config.EngineBrakeRemovalBlacklist` — cars that should keep their engine braking
 - `Config.AirControlAllowlist` and `Config.WheeliePreventionVehicles` — custom bikes
   (`lb_kawasaki`, `lbfatboy`, `lb_polkandra`)
 
