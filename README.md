@@ -4,7 +4,7 @@ One resource that replaces half a dozen anti-abuse and realism scripts: antibump
 progressive crash damage, brake-boost and double-clutch prevention, air control lock,
 wheelie limiter, prop remover, manual transmission and engine-brake removal.
 
-**[▶ Buy on Tebex](TEBEX_LINK_HERE)** · **[📺 Video preview](VIDEO_LINK_HERE)**
+**[▶ Buy on Tebex](https://ryugarage.tebex.io/package/7404520)** · **[💬 Discord](https://discord.gg/WutjUKnpsa)**
 
 > This repository holds the **documentation only**. The resource itself is delivered
 > through Tebex.
